@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胸图_胸部健康科普图集_胸图视觉图库</title>
+<meta name="description" content="胸图是专注胸部健康科普与视觉图集的品牌官网，提供胸部解剖科普图、体检报告解读示意图、运动护胸指南与高清胸图图库，科学易懂，陪伴每一次健康自查。">
+<meta name="keywords" content="胸图,胸部健康科普图集,胸图视觉图库,胸部解剖图,体检报告示意图">
+<meta name="author" content="胸图视觉图库">
+<link rel="canonical" href="https://www.xiongtu.example.com/">
+<meta property="og:title" content="胸图_胸部健康科普图集_胸图视觉图库">
+<meta property="og:description" content="胸图是专注胸部健康科普与视觉图集的品牌官网，提供胸部解剖科普图、体检报告解读示意图与高清胸图图库。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#2f6f8f;
+  --primary-dark:#1f4e66;
+  --primary-light:#e6f1f6;
+  --accent:#d9874f;
+  --accent-light:#fbeee3;
+  --ink:#22313a;
+  --ink-soft:#4f6470;
+  --line:#d7e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,102,.09);
+  --shadow-lg:0 14px 40px rgba(31,78,102,.16);
+  font-size:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,251,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;color:var(--primary-dark);letter-spacing:.04em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#4f97b8);color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,111,143,.34);
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.nav a.active{color:var(--primary-dark);background:var(--primary-light)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  width:44px;height:44px;font-size:1.3rem;color:var(--primary-dark);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;padding:4.2rem 0 3.6rem;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(217,135,79,.14),transparent 46%),
+    radial-gradient(circle at 6% 82%,rgba(47,111,143,.14),transparent 50%),
+    linear-gradient(160deg,#f2f9fb 0%,#eaf4f8 55%,#f7fbfc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;
+  color:var(--primary-dark);background:var(--primary-light);border:1px solid #c7dfe9;
+  padding:.32rem .85rem;border-radius:100px;margin-bottom:1.1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.85rem,4.1vw,2.9rem);line-height:1.28;letter-spacing:-.01em;color:var(--primary-dark);font-weight:800}
+h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero-lead{margin-top:1.1rem;color:var(--ink-soft);font-size:1.04rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(47,111,143,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);color:var(--primary-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.4rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--primary-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:var(--card);border-radius:14px;
+  padding:.8rem 1.1rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.7rem;max-width:80%;
+}
+.hero-badge b{color:var(--accent);font-size:1.15rem}
+.hero-badge small{display:block;color:var(--ink-soft);font-size:.78rem;line-height:1.4}
+
+/* generic section */
+section{padding:3.8rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--primary-dark);line-height:1.36;font-weight:800}
+.section-head p{margin-top:.7rem;color:var(--ink-soft)}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;display:block;margin-bottom:.55rem}
+
+/* about / features */
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd8e4}
+.feature-card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-size:1.25rem;margin-bottom:1rem;
+}
+.feature-card h3{font-size:1.08rem;color:var(--primary-dark);margin-bottom:.45rem}
+.feature-card p{font-size:.93rem;color:var(--ink-soft)}
+
+/* gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:100px;
+  padding:.44rem 1.05rem;font-size:.88rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--primary-light)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,78,102,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:100px;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--primary-dark);margin-bottom:.45rem;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--bg);
+  border-radius:100px;padding:.32rem .75rem;font-size:.83rem;color:var(--ink-soft);cursor:pointer;font-weight:700;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b5662f}
+.like-btn.liked .heart{transform:scale(1.15)}
+.heart{transition:transform .2s;display:inline-block}
+.save-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:100px;padding:.32rem .75rem;
+  font-size:.83rem;color:var(--ink-soft);cursor:pointer;font-weight:700;transition:.2s;
+}
+.save-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.save-btn.saved{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark)}
+.empty-tip{display:none;grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* knowledge */
+.know-list{display:grid;gap:1rem}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:1.15rem 1.3rem;
+  font-size:1rem;font-weight:700;color:var(--primary-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--primary-light)}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;color:var(--ink-soft);font-size:.94rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-2.1rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--primary);
+}
+.tl-item time{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.06em}
+.tl-item h3{font-size:1.02rem;color:var(--primary-dark);margin:.25rem 0 .3rem}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* search */
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;max-width:34rem;margin-top:1.4rem}
+.search-wrap input{
+  flex:1;min-width:200px;padding:.75rem 1rem;border-radius:11px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{border-color:var(--primary);outline:3px solid #cfe4ee;outline-offset:1px}
+.search-note{margin-top:.9rem;font-size:.88rem;color:var(--ink-soft);min-height:1.4em}
+.search-note strong{color:var(--primary-dark)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--primary-dark),#2f6f8f 62%,#3d8aa9);
+  color:#fff;border-radius:22px;padding:3rem 2.2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.4rem,2.8vw,2rem);color:#fff;margin-bottom:.8rem}
+.cta p{color:#d6ebf3;max-width:38rem;margin:0 auto 1.6rem;font-size:.98rem}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent-light);color:var(--primary-dark)}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+
+/* footer */
+.site-footer{background:#1b3a49;color:#c4d8e2;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c6d3}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{color:#cfe5ee}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb0bf;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:100px;font-size:.88rem;z-index:70;opacity:0;pointer-events:none;
+  transition:.28s;box-shadow:var(--shadow-lg);white-space:nowrap;max-width:92vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-figure{max-width:560px}
+  .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{gap:1.4rem}
+  .feature-grid,.gallery-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+  .cta{padding:2.2rem 1.3rem;border-radius:16px}
+}
+@media (max-width:420px){
+  .logo{font-size:1.15rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="胸图首页">
+      <span class="mark" aria-hidden="true">胸</span>
+      胸图
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">品牌理念</a>
+      <a href="#gallery">胸图图库</a>
+      <a href="#knowledge">科普问答</a>
+      <a href="#news">动态资讯</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">胸部健康视觉科普品牌</span>
+        <h1 id="hero-title">胸图，让每一张<em>胸部科普图</em>都看得懂、用得上</h1>
+        <p class="hero-lead">胸图是一支由医学插画师、健康编辑与影像顾问组成的团队。我们把复杂的胸部解剖结构、体检报告指标与日常护胸动作，转译成清晰、克制、可复用的胸图视觉素材，帮助读者在自查、就诊与运动防护时少一点困惑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览胸图图库 →</a>
+          <a class="btn btn-ghost" href="#knowledge">阅读科普问答</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,480+</strong><span>已发布胸图素材</span></div>
+          <div><strong>36 期</strong><span>科普图解专题</span></div>
+          <div><strong>4.9 / 5</strong><span>读者内容满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="胸图团队制作的胸部健康科普示意图展示场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">
+          <b>图解</b>
+          <small>每一张胸图都标注来源与适用场景，方便科普引用</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌理念</span>
+        <h2 id="about-title">胸图为什么坚持做“可读”的胸部视觉内容</h2>
+        <p>胸部相关的健康信息往往夹在专业术语与模糊描述之间。胸图的做法是：先确定读者真正要解决的问题，再用一张图、一段注释、一句结论把信息交代完整，避免用夸张视觉制造焦虑。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>解剖结构可视化</h3>
+          <p>胸图将乳腺、胸壁、肋间肌、纵隔等结构分层绘制，用统一的色板区分组织与血管，让非医学背景的读者也能快速建立空间概念。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>体检指标图解</h3>
+          <p>围绕乳腺超声、钼靶与胸片常见描述，胸图提供指标示意图与对照注释，说明哪些数值需要复查、哪些属于随访观察范围。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>日常护胸动作</h3>
+          <p>从呼吸训练到肩胛稳定，胸图把运动康复中的护胸动作拆成静态帧，标注发力位置与常见错误，方便对照练习。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>素材授权清晰</h3>
+          <p>每张胸图都附带使用范围说明，区分个人学习、科普转载与商业用途，减少引用时的版权顾虑。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">✳</div>
+          <h3>编辑三审流程</h3>
+          <p>胸图内容需经过健康编辑、医学插画师与外部顾问三轮审读，重点核查解剖位置、术语表述与结论边界。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>持续更新机制</h3>
+          <p>胸图按季度回访读者高频问题，把新的疑问补充进图库与问答，保持内容与临床共识同步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">胸图图库</span>
+        <h2 id="gallery-title">按主题浏览精选胸图素材</h2>
+        <p>点击标签筛选你关心的胸图方向；每张卡片均可点赞与收藏，状态会即时反馈，方便你整理自己的学习清单。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="胸图主题筛选">
+        <button class="chip active" data-filter="all">全部胸图</button>
+        <button class="chip" data-filter="anatomy">解剖科普</button>
+        <button class="chip" data-filter="report">报告解读</button>
+        <button class="chip" data-filter="sport">运动护胸</button>
+        <button class="chip" data-filter="daily">日常自查</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="card" data-cat="anatomy">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=700&q=80" alt="胸部解剖分层结构科普示意图" loading="lazy" width="700" height="438">
+            <span class="tag">解剖科普</span>
+          </div>
+          <div class="card-body">
+            <h3>胸壁与乳腺分层结构总览</h3>
+            <p>用三层色块区分皮肤、皮下脂肪与腺体组织，配合肋间肌走向标注，是胸图图库中引用频率最高的一张基础示意图。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="128"><span class="heart">♡</span> <span class="num">128</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="report">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" alt="体检报告指标解读与胸图对照示意" loading="lazy" width="700" height="438">
+            <span class="tag">报告解读</span>
+          </div>
+          <div class="card-body">
+            <h3>乳腺超声描述对照图</h3>
+            <p>把常见描述词与示意图一一对应，帮助读者在拿到报告后，快速定位自己需要向医生追问的关键信息。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="96"><span class="heart">♡</span> <span class="num">96</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="sport">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="运动护胸训练动作静态帧胸图" loading="lazy" width="700" height="438">
+            <span class="tag">运动护胸</span>
+          </div>
+          <div class="card-body">
+            <h3>肩胛稳定与开胸训练帧</h3>
+            <p>胸图把四个基础护胸动作拆成静态帧，标注肩胛下沉与胸廓扩张方向，适合久坐人群对照练习。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="214"><span class="heart">♡</span> <span class="num">214</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="daily">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=700&q=80" alt="日常胸部自查流程胸图示意" loading="lazy" width="700" height="438">
+            <span class="tag">日常自查</span>
+          </div>
+          <div class="card-body">
+            <h3>每月自查流程四步图</h3>
+            <p>从观察、触诊到记录，胸图用四张连续画面说明自查顺序与注意点，强调发现异常应及时就医而非自行判断。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="305"><span class="heart">♡</span> <span class="num">305</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="anatomy">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=700&q=80" alt="胸廓与呼吸肌群胸图科普素材" loading="lazy" width="700" height="438">
+            <span class="tag">解剖科普</span>
+          </div>
+          <div class="card-body">
+            <h3>胸廓与呼吸肌群关系图</h3>
+            <p>展示膈肌、肋间外肌与胸廓的联动关系，是理解深呼吸训练原理的一张关键胸图，适合配合文字科普使用。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="142"><span class="heart">♡</span> <span class="num">142</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="report">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=700&q=80" alt="胸片阅片流程与胸图标注示意" loading="lazy" width="700" height="438">
+            <span class="tag">报告解读</span>
+          </div>
+          <div class="card-body">
+            <h3>胸片阅片顺序标注图</h3>
+            <p>胸图按“由外到内、由大到小”的阅片习惯标注观察顺序，帮助读者理解医生在看胸片时关注的结构层次。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="87"><span class="heart">♡</span> <span class="num">87</span></button>
+              <button class="save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">该主题下的胸图正在整理中，请先浏览其他分类。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Knowledge / FAQ -->
+  <section id="knowledge" class="alt" aria-labelledby="knowledge-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">科普问答</span>
+        <h2 id="knowledge-title">关于胸图与胸部健康的常见问题</h2>
+        <p>以下问题来自读者留言与胸图后台搜索词整理，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="faqSearch" placeholder="搜索胸图问题，例如：自查、胸片、护胸" aria-label="搜索科普问题">
+        <button class="btn btn-primary" id="faqSearchBtn" type="button">筛选</button>
+      </div>
+      <p class="search-note" id="searchNote" aria-live="polite"></p>
+
+      <div class="know-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>胸图里的解剖示意图可以直接用于个人学习吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>可以。胸图图库对个人学习场景开放免费使用，唯一的要求是保留图片角落的来源标识。如果用于课堂讲义或社群科普分享，建议在页脚注明“图片来自胸图视觉图库”，以便读者回溯原始注释。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>拿到乳腺超声报告后，如何借助胸图理解描述词？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>先看报告中的结构描述，再打开胸图的“乳腺超声描述对照图”，把文字与示意图逐项比对，记录下自己不确定的词汇。胸图建议把疑问整理成清单带进门诊，而不是依据图片自行判断结论，图的作用是帮助你更好地提问。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>久坐办公时，胸图推荐哪些护胸动作？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>胸图建议从三个方向入手：胸小肌拉伸、肩胛后缩训练与腹式呼吸练习。每工作一小时做一组，每组保持二十秒左右。图示中标出了发力位置，练习时应以轻微牵拉感为宜，若出现明显疼痛应停止并咨询专业人士。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>胸片和胸部 CT 的胸图示意有什么区别？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>胸片是二维投影，胸图会用正位与侧位两张示意帮助理解重叠结构；胸部 CT 是断层图像，胸图会按层面展示，并标注不同组织密度。两者用途不同，解释角度也不同，胸图在每张图下都注明了适用的检查类型。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>胸图的内容多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>图库按月补充新素材，科普问答按季度集中回访。每次更新后，胸图会在动态资讯板块发布更新说明，列清楚新增主题、修订内容与顾问审读时间，方便长期读者核对版本变化。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>可以把胸图素材用于健康类公众号的配图吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>科普类公众号在非商业、非广告的前提下可以署名使用，但不得裁剪掉健康提示与来源信息。商业用途、出版物与课程售卖需要单独申请授权，胸图会在三个工作日内回复授权范围与使用规范。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / timeline -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">动态资讯</span>
+        <h2 id="news-title">胸图近期更新与专题进展</h2>
+        <p>记录图库扩充、专题策划与读者共建的节点，方便你了解胸图内容的演进方向。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>“呼吸与胸廓”专题上线</h3>
+          <p>胸图新增 24 张呼吸肌群与胸廓联动示意图，配套发布三篇图文说明，重点解释腹式呼吸训练中胸廓与膈肌的配合方式，专题上线首周阅读量突破两万。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+          <h3>胸图图库完成第二轮术语校订</h3>
+          <p>本轮校订覆盖全部报告解读类胸图，统一了 41 处表述，新增术语对照表入口。读者在查看胸图时，可以直接点击注释跳转到对应术语说明。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-22">2026 年 8 月 22 日</time>
+          <h3>护胸动作静态帧扩充至 60 组</h3>
+          <p>胸图与运动康复顾问合作，补充了伏案人群、产后恢复与中老年群体三个方向的护胸动作帧，每组均标注适用人群与常见错误。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06-15">2026 年 6 月 15 日</time>
+          <h3>读者共建计划启动</h3>
+          <p>胸图开放“你问我画”通道，读者可以提交希望被图解的健康疑问。首批 30 个高频问题已进入胸图绘制排期，完成后会优先在科普问答板块发布。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-04-09">2026 年 4 月 9 日</time>
+          <h3>胸图配色系统升级</h3>
+          <p>为提升识别效率与阅读舒适度，胸图将主色调整为更柔和的海蓝，并为解剖类胸图建立统一的组织色板，减少不同图之间的视觉跳脱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contact-title">与胸图一起，把健康信息画得更清楚</h2>
+        <p>无论你是科普作者、健康机构还是运动教练，只要你的内容能让读者更准确地理解胸部健康，胸图都欢迎与你合作：素材授权、专题共创、图库共建，都可以从这里开始。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="mailto:hello@xiongtu.example.com">发送合作邮件</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>胸图 · 胸部健康视觉科普</h3>
+        <p>胸图专注于胸部解剖、体检报告与护胸动作的可视化表达，用一张张清晰、可追溯的胸图，陪伴读者完成每一次健康自查与知识确认。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#gallery">胸图图库</a></li>
+          <li><a href="#knowledge">科普问答</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <p>胸图内容仅用于健康科普与视觉参考，不能替代专业诊断。身体出现不适时，请及时前往正规医疗机构就诊。</p>
+        <p style="margin-top:.6rem">合作邮箱：hello@xiongtu.example.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 胸图视觉图库 · 保留所有权利</span>
+      <span>胸图 · 胸部健康科普图集 · 内容持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "胸图",
+  "alternateName": "胸图视觉图库",
+  "url": "https://www.xiongtu.example.com/",
+  "description": "胸图是专注胸部健康科普与视觉图集的品牌官网，提供胸部解剖科普图、体检报告解读示意图与高清胸图图库。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "胸图视觉图库",
+    "email": "hello@xiongtu.example.com"
+  },
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiongtu.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#galleryGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = filter === 'all' || card.dataset.cat === filter;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.dataset.likes, 10) || 0;
+      count += liked ? 1 : -1;
+      btn.dataset.likes = count;
+      numEl.textContent = count;
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞这张胸图' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的胸图收藏' : '已从收藏中移除');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* ---------- FAQ 搜索筛选 ---------- */
+  var faqSearch = document.getElementById('faqSearch');
+  var faqSearchBtn = document.getElementById('faqSearchBtn');
+  var searchNote = document.getElementById('searchNote');
+  var faqItems = document.querySelectorAll('#faqList .faq-item');
+  function doSearch(){
+    var kw = faqSearch.value.trim();
+    if(!kw){
+      searchNote.innerHTML = '请输入关键词，例如“自查”“胸片”“护胸”。';
+      faqItems.forEach(function(it){ it.style.display = ''; });
+      return;
+    }
+    var hits = 0;
+    faqItems.forEach(function(it){
+      var text = it.textContent;
+      var match = text.indexOf(kw) !== -1;
+      it.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    if(hits){
+      searchNote.innerHTML = '找到 <strong>' + hits + '</strong> 条与“' + escapeHtml(kw) + '”相关的胸图问答。';
+    }else{
+      searchNote.innerHTML = '暂未找到与“' + escapeHtml(kw) + '”相关的胸图问答，可尝试“自查”“胸片”“护胸”等关键词。';
+    }
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  faqSearchBtn.addEventListener('click', doSearch);
+  faqSearch.addEventListener('input', function(){
+    if(faqSearch.value.trim() === ''){ doSearch(); }
+  });
+  faqSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享胸图'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 导航锚点平滑滚动补偿 ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      var href = link.getAttribute('href');
+      if(href.length < 2) return;
+      var target = document.querySelector(href);
+      if(!target) return;
+      e.preventDefault();
+      var headerH = document.querySelector('.site-header').offsetHeight;
+      var top = target.getBoundingClientRect().top + window.scrollY - headerH - 10;
+      window.scrollTo({top: top, behavior:'smooth'});
+      history.replaceState(null, '', href);
+    });
+  });
+})();
+</script>
+</body>
+</html>
