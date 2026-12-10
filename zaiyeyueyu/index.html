@@ -1,0 +1,1529 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>夜月桃花痒痒痒_春日桃花夜游品牌_痒痒痒文化体验</title>
+  <meta name="description" content="夜月桃花痒痒痒，春日桃花主题夜游品牌。提供桃花夜赏、文创周边、沉浸式体验与城市微旅，感受夜月与桃花的浪漫痒痒痒。">
+  <meta name="theme-color" content="#1f2a44">
+  <meta name="author" content="夜月桃花痒痒痒">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root {
+      --ink: #1f2a44;
+      --ink-soft: #3d4a6b;
+      --peach: #e9737e;
+      --peach-deep: #c94f5e;
+      --blossom: #f7b7be;
+      --cream: #fdf6f0;
+      --mist: #f2e8f0;
+      --gold: #c9a05a;
+      --white: #ffffff;
+      --radius: 20px;
+      --shadow: 0 14px 40px rgba(31, 42, 68, 0.12);
+      --shadow-soft: 0 6px 18px rgba(31, 42, 68, 0.08);
+      --transition: 0.28s ease;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 92% 3%, rgba(233, 115, 126, 0.10) 0, transparent 32%),
+        radial-gradient(circle at 4% 42%, rgba(247, 183, 190, 0.16) 0, transparent 30%),
+        var(--cream);
+      line-height: 1.75;
+      font-size: clamp(15px, 1.02vw, 17px);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--peach-deep);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: min(1180px, 92vw);
+      margin-inline: auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4em;
+      padding: 0.7em 1.5em;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: var(--transition);
+      background: var(--peach);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(233, 115, 126, 0.28);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--peach-deep);
+      transform: translateY(-2px);
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: rgba(31, 42, 68, 0.22);
+      box-shadow: none;
+    }
+
+    .btn-ghost:hover,
+    .btn-ghost:focus-visible {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 0.22em 0.85em;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      background: rgba(233, 115, 126, 0.12);
+      color: var(--peach-deep);
+      border: 1px solid rgba(233, 115, 126, 0.28);
+    }
+
+    /* ---------- Skip link ---------- */
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -60px;
+      z-index: 999;
+      background: var(--ink);
+      color: #fff;
+      padding: 0.6em 1.2em;
+      border-radius: 8px;
+      transition: top 0.2s;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+      color: #fff;
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 246, 240, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(31, 42, 68, 0.07);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.9rem;
+    }
+
+    .logo {
+      font-size: clamp(1.15rem, 2.3vw, 1.5rem);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 0.45em;
+    }
+
+    .logo::before {
+      content: "";
+      width: 0.65em;
+      height: 0.65em;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fff 0 18%, var(--blossom) 40%, var(--peach) 100%);
+      box-shadow: 0 0 0 3px rgba(233, 115, 126, 0.18);
+    }
+
+    .logo:hover {
+      text-decoration: none;
+      color: var(--peach-deep);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(31, 42, 68, 0.2);
+      border-radius: 10px;
+      padding: 0.5rem 0.65rem;
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      margin: 4px auto;
+      background: var(--ink);
+      transition: var(--transition);
+    }
+
+    .site-nav ul {
+      display: flex;
+      align-items: center;
+      gap: clamp(0.6rem, 1.6vw, 1.5rem);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .site-nav a {
+      color: var(--ink-soft);
+      font-size: 0.94rem;
+      font-weight: 600;
+      padding: 0.35em 0.2em;
+      position: relative;
+    }
+
+    .site-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--peach);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s ease;
+    }
+
+    .site-nav a:hover::after,
+    .site-nav a:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    .site-nav a:hover {
+      text-decoration: none;
+      color: var(--peach-deep);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(3rem, 8vw, 6.5rem);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -6vw;
+      top: -12vw;
+      width: 38vw;
+      height: 38vw;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 40%, rgba(247, 183, 190, 0.5), rgba(233, 115, 126, 0.06) 65%, transparent 70%);
+      z-index: -1;
+      filter: blur(2px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: clamp(1.8rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5.2vw, 3.55rem);
+      line-height: 1.15;
+      margin: 0.35em 0 0.4em;
+      letter-spacing: 0.02em;
+      font-weight: 900;
+    }
+
+    .hero h1 .accent {
+      color: var(--peach-deep);
+      background: linear-gradient(180deg, transparent 62%, rgba(247, 183, 190, 0.55) 62%);
+      padding-inline: 0.05em;
+    }
+
+    .hero p.lead {
+      font-size: clamp(1rem, 1.4vw, 1.14rem);
+      color: var(--ink-soft);
+      max-width: 36em;
+      margin: 0 0 1.6em;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .hero-figure {
+      position: relative;
+      border-radius: 46% 54% 44% 56% / 52% 42% 58% 48%;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 6px solid rgba(255, 255, 255, 0.7);
+      aspect-ratio: 4 / 4.4;
+      background: var(--mist);
+    }
+
+    .hero-figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .hero-figure:hover img {
+      transform: scale(1.04);
+    }
+
+    .hero-badge {
+      position: absolute;
+      left: 6%;
+      bottom: 7%;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 14px;
+      padding: 0.65em 1em;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-badge::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 1.1em;
+    }
+
+    /* ---------- Ticker ---------- */
+    .ticker {
+      background: var(--ink);
+      color: #f7eef2;
+      padding-block: 0.75rem;
+      font-size: 0.88rem;
+      letter-spacing: 0.05em;
+    }
+
+    .ticker .wrap {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .ticker .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--peach);
+      box-shadow: 0 0 0 4px rgba(233, 115, 126, 0.22);
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      padding-block: clamp(2.8rem, 6vw, 5rem);
+    }
+
+    .section-head {
+      display: grid;
+      gap: 0.4rem;
+      margin-bottom: clamp(1.6rem, 3.5vw, 2.6rem);
+      max-width: 720px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.45rem, 3.1vw, 2.15rem);
+      line-height: 1.28;
+      margin: 0;
+      letter-spacing: 0.01em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-soft);
+    }
+
+    /* ---------- Filters ---------- */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .filter-chip {
+      border: 1px solid rgba(31, 42, 68, 0.16);
+      background: #fff;
+      color: var(--ink-soft);
+      padding: 0.42em 1.05em;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--peach);
+      color: var(--peach-deep);
+    }
+
+    .filter-chip[aria-pressed="true"] {
+      background: var(--peach);
+      border-color: var(--peach);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(233, 115, 126, 0.28);
+    }
+
+    /* ---------- Cards ---------- */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+      gap: clamp(1rem, 2.4vw, 1.6rem);
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(31, 42, 68, 0.06);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-img {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: var(--mist);
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .card:hover .card-img img {
+      transform: scale(1.05);
+    }
+
+    .card-body {
+      padding: 1.15rem 1.3rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      flex: 1;
+    }
+
+    .card-body h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.35;
+    }
+
+    .card-body p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      font-size: 0.8rem;
+      color: #7c849c;
+      padding-top: 0.6rem;
+      border-top: 1px dashed rgba(31, 42, 68, 0.1);
+      margin-top: 0.3rem;
+    }
+
+    .like-btn {
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-size: 0.82rem;
+      color: var(--peach-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35em;
+      padding: 0.25em 0.5em;
+      border-radius: 999px;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .like-btn:hover {
+      background: rgba(233, 115, 126, 0.1);
+    }
+
+    .like-btn[aria-pressed="true"] {
+      background: rgba(233, 115, 126, 0.16);
+      color: var(--peach-deep);
+      font-weight: 700;
+    }
+
+    .like-btn .heart {
+      font-size: 1em;
+      transition: transform 0.2s;
+      display: inline-block;
+    }
+
+    .like-btn[aria-pressed="true"] .heart {
+      transform: scale(1.18);
+    }
+
+    /* ---------- Story ---------- */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: clamp(1.6rem, 4.5vw, 3.6rem);
+      align-items: center;
+    }
+
+    .story-figure {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .story-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3.4;
+      object-fit: cover;
+    }
+
+    .story-text h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin-top: 0;
+      line-height: 1.3;
+    }
+
+    .story-text p {
+      color: var(--ink-soft);
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.6rem;
+    }
+
+    .stat {
+      background: #fff;
+      border-radius: 14px;
+      padding: 0.9rem 0.7rem;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(31, 42, 68, 0.05);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+      color: var(--peach-deep);
+      line-height: 1.2;
+    }
+
+    .stat span {
+      font-size: 0.76rem;
+      color: #6d7894;
+      letter-spacing: 0.03em;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-list {
+      display: grid;
+      gap: 0.85rem;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border-radius: 14px;
+      border: 1px solid rgba(31, 42, 68, 0.07);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 1.05rem 1.3rem;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-family: inherit;
+      transition: background 0.2s;
+    }
+
+    .faq-q:hover {
+      background: rgba(247, 183, 190, 0.12);
+    }
+
+    .faq-q .indicator {
+      font-size: 1.2rem;
+      color: var(--peach);
+      transition: transform 0.25s;
+      flex-shrink: 0;
+    }
+
+    .faq-q[aria-expanded="true"] .indicator {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .faq-a p {
+      margin: 0;
+      padding: 0 1.3rem 1.15rem;
+      color: var(--ink-soft);
+      font-size: 0.92rem;
+    }
+
+    /* ---------- Newsletter / CTA ---------- */
+    .cta-band {
+      background:
+        radial-gradient(circle at 12% 20%, rgba(247, 183, 190, 0.4), transparent 42%),
+        radial-gradient(circle at 88% 85%, rgba(201, 160, 90, 0.22), transparent 45%),
+        var(--ink);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: clamp(1.8rem, 5vw, 3.4rem);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.6rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      margin-top: 0;
+      font-size: clamp(1.35rem, 3vw, 1.95rem);
+      line-height: 1.3;
+    }
+
+    .cta-band p {
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 0;
+    }
+
+    .cta-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .cta-form input {
+      flex: 1 1 180px;
+      padding: 0.75em 1em;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .cta-form input::placeholder {
+      color: rgba(255, 255, 255, 0.58);
+    }
+
+    .cta-form input:focus {
+      border-color: var(--blossom);
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .cta-form .btn {
+      background: var(--blossom);
+      color: var(--ink);
+      box-shadow: none;
+      flex-shrink: 0;
+    }
+
+    .cta-form .btn:hover {
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .form-msg {
+      flex-basis: 100%;
+      font-size: 0.82rem;
+      color: var(--blossom);
+      min-height: 1.2em;
+      margin: 0;
+    }
+
+    /* ---------- Tags ---------- */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 1.2rem;
+    }
+
+    .tag {
+      background: #fff;
+      border: 1px solid rgba(31, 42, 68, 0.12);
+      padding: 0.35em 0.85em;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .tag:hover {
+      border-color: var(--peach);
+      color: var(--peach-deep);
+      background: rgba(233, 115, 126, 0.06);
+    }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      background: #16203a;
+      color: #c4cadd;
+      padding-block: 2.6rem 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr;
+      gap: 1.8rem;
+    }
+
+    .site-footer h3,
+    .site-footer h4 {
+      color: #fff;
+      margin: 0 0 0.9rem;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+    }
+
+    .site-footer p {
+      font-size: 0.86rem;
+      line-height: 1.8;
+      color: #aeb6cf;
+      margin: 0 0 0.7em;
+    }
+
+    .site-footer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .site-footer a {
+      color: #c4cadd;
+      font-size: 0.86rem;
+    }
+
+    .site-footer a:hover {
+      color: var(--blossom);
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 2rem;
+      padding-top: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.6rem;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: #9aa3c0;
+    }
+
+    .footer-bottom a {
+      color: #c4cadd;
+      font-size: 0.8rem;
+    }
+
+    /* ---------- Back to top ---------- */
+    .to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 22px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--peach);
+      color: #fff;
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(233, 115, 126, 0.36);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(14px);
+      transition: var(--transition);
+      z-index: 90;
+    }
+
+    .to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .to-top:hover {
+      background: var(--peach-deep);
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 30px;
+      transform: translate(-50%, 20px);
+      background: var(--ink);
+      color: #fff;
+      padding: 0.65em 1.4em;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      z-index: 200;
+      pointer-events: none;
+      max-width: 88vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-figure {
+        max-width: 520px;
+        margin-inline: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cta-band {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .site-nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: rgba(253, 246, 240, 0.98);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(31, 42, 68, 0.08);
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.35s ease;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .site-nav.open {
+        max-height: 420px;
+      }
+
+      .site-nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.6rem 1.2rem 1.1rem;
+      }
+
+      .site-nav a {
+        display: block;
+        padding: 0.75em 0.2em;
+        border-bottom: 1px dashed rgba(31, 42, 68, 0.09);
+        font-size: 0.96rem;
+      }
+
+      .site-nav li:last-child a {
+        border-bottom: 0;
+      }
+
+      .header-inner {
+        position: relative;
+      }
+
+      .stat-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .ticker .wrap {
+        justify-content: flex-start;
+        font-size: 0.8rem;
+      }
+
+      .stat-row {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .cta-form .btn {
+        width: 100%;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="夜月桃花痒痒痒官网首页">夜月桃花痒痒痒</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#experiences">夜游体验</a></li>
+          <li><a href="#journal">桃花手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="chip">春日限定 · 夜游品牌</span>
+          <h1 id="heroTitle">在<span class="accent">夜月</span>与<span class="accent">桃花</span>之间，感受<span class="accent">痒痒痒</span>的心动</h1>
+          <p class="lead">夜月桃花痒痒痒，一个以春夜桃花为灵感的城市夜游品牌。我们相信，最好的春天不在白天，而在月亮升起、桃花微香、心里有点痒痒痒的那段时间。从沉浸式夜赏到桃花文创，为你留住一整季的柔软。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#experiences">探索夜游体验</a>
+            <a class="btn btn-ghost" href="#journal">阅读桃花手记</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80" alt="夜月下盛开的桃花枝，粉色花瓣在月光中轻轻摇曳" width="900" height="990" loading="eager">
+          <figcaption class="hero-badge">三月至四月 · 夜赏进行中</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="wrap">
+        <span class="dot"></span>
+        <span>夜月桃花痒痒痒 · 春夜微旅</span>
+        <span class="dot"></span>
+        <span>桃花夜赏专线已开放预约</span>
+        <span class="dot"></span>
+        <span>城市限定 · 限量文创同步上线</span>
+      </div>
+    </div>
+
+    <section id="story" aria-labelledby="storyTitle">
+      <div class="wrap story-grid">
+        <div class="story-text">
+          <span class="chip">品牌故事</span>
+          <h2 id="storyTitle">为什么叫「夜月桃花痒痒痒」？</h2>
+          <p>一切始于一个四月夜晚。晚风拂过河岸，桃花在月光里轻轻颤动，像有细小的电流从枝头传到指尖。那一刻我们找不到准确的词，只想到「痒痒痒」——不是不适，而是一种被春天轻轻挠了一下的心动。</p>
+          <p>于是「夜月桃花痒痒痒」成为品牌名。我们用夜游、手作、香氛与影像，把这种春日特有的酥麻感复刻下来。每一场夜游都经过实地踏勘，选择花开最盛、月色最好的小径，让参与者不必远行，也能与春夜桃花独处。</p>
+          <p>品牌坚持小规模、预约制与在地共创，与城市公园、独立花艺师和青年摄影师合作，让夜月桃花痒痒痒成为城市春季记忆的一部分。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>18</strong><span>条夜赏路线</span></div>
+            <div class="stat"><strong>32</strong><span>位共创伙伴</span></div>
+            <div class="stat"><strong>4.9</strong><span>夜游口碑评分</span></div>
+          </div>
+        </div>
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="月光透过桃花花瓣洒在小径上，营造夜月桃花痒痒痒的浪漫氛围" width="900" height="760" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="experiences" aria-labelledby="expTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="chip">夜游体验</span>
+          <h2 id="expTitle">把夜月桃花痒痒痒，装进一场夜游</h2>
+          <p>按体验类型筛选，找到最适合你的春夜方式。每一条路线都围绕「夜月」「桃花」「痒痒痒」三个关键词设计，从视觉、气味到触感层层递进。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="按体验类型筛选">
+          <button class="filter-chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-chip" data-filter="夜赏" aria-pressed="false">夜赏</button>
+          <button class="filter-chip" data-filter="手作" aria-pressed="false">手作</button>
+          <button class="filter-chip" data-filter="香氛" aria-pressed="false">香氛</button>
+          <button class="filter-chip" data-filter="影像" aria-pressed="false">影像</button>
+        </div>
+
+        <div class="card-grid" id="experienceGrid">
+
+          <article class="card" data-type="夜赏">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=700&q=80" alt="夜月桃花痒痒痒夜赏路线中桃花在灯光下泛着柔光" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>月下桃花小径 · 90 分钟夜赏</h3>
+              <p>沿河岸缓行，跟随语音导览辨认不同品种的桃花。月色与花影交错，是夜月桃花痒痒痒最经典的入门体验。</p>
+              <div class="card-meta">
+                <span>夜赏 · 每晚 19:30</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="1204">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">1204</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-type="手作">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=700&q=80" alt="参与者正在制作桃花主题手作，呼应夜月桃花痒痒痒的春日氛围" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>桃花笺手作 · 把春夜带回家</h3>
+              <p>用花瓣与手工纸制作桃花笺，再写下今晚的月色。夜月桃花痒痒痒的手作课堂，适合安静地待上一个小时。</p>
+              <div class="card-meta">
+                <span>手作 · 周末 15:00</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="863">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">863</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-type="香氛">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=700&q=80" alt="夜月桃花痒痒痒定制桃花香氛，玻璃瓶与花瓣陈列" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>夜月桃花香氛 · 气味里的痒痒痒</h3>
+              <p>调香师以桃花、白茶与夜露为基调，调制出专属于夜月桃花痒痒痒的气味。现场可试香并定制标签。</p>
+              <div class="card-meta">
+                <span>香氛 · 每日 14:00</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="948">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">948</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-type="影像">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=80" alt="夜月桃花痒痒痒夜拍活动中摄影师记录桃花与月影" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>桃花夜拍 · 月光是最好的打光师</h3>
+              <p>跟随青年摄影师，用慢门记录夜月与桃花的流动感。夜月桃花痒痒痒提供小型补光设备与拍摄指导。</p>
+              <div class="card-meta">
+                <span>影像 · 周五 20:00</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="721">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">721</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-type="夜赏">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=80" alt="城市公园夜月桃花痒痒痒夜赏线路中的灯光装置" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>城市桃花地图 · 自由夜行</h3>
+              <p>领取一份手绘桃花地图，按自己的节奏寻找城中花树。夜月桃花痒痒痒在地图背面留了三处彩蛋。</p>
+              <div class="card-meta">
+                <span>夜赏 · 全天可领</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="1103">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">1103</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-type="手作">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="夜月桃花痒痒痒手作体验中的信纸与花瓣标本" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>花瓣标本信 · 写给春天的信</h3>
+              <p>把当晚拾到的花瓣压进信纸，寄给未来的自己。夜月桃花痒痒痒提供一年后的定时寄出服务。</p>
+              <div class="card-meta">
+                <span>手作 · 周六 16:00</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="657">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">657</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="journal" aria-labelledby="journalTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="chip">桃花手记</span>
+          <h2 id="journalTitle">关于夜月桃花痒痒痒的春夜笔记</h2>
+          <p>来自策划团队与参与者的观察、随笔与花讯。我们记录月亮、桃花，以及那些让人心里痒痒痒的小瞬间。</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=80" alt="盛开的桃花特写，展现夜月桃花痒痒痒的春日花讯" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>花讯速报：今年桃花开得比往年早一周</h3>
+              <p>根据连续三周的物候记录，城市河岸的桃花已进入盛花期。夜月桃花痒痒痒建议夜赏安排在日落后四十分钟，月色与灯光层次最丰富。</p>
+              <div class="card-meta">
+                <span>2026 年 12 月 3 日 · 花讯</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="412">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">412</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=80" alt="参与者提灯夜游，呼应夜月桃花痒痒痒的夜游氛围" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>夜游手记：当月亮成为领队</h3>
+              <p>没有舞台与喇叭，一场夜游可以很安静。夜月桃花痒痒痒的领队只在必要时引导，其余时间交给风、花影和每个人的脚步。</p>
+              <div class="card-meta">
+                <span>2026 年 12 月 2 日 · 随笔</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="377">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">377</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=700&q=80" alt="桃花与夜灯特写，夜月桃花痒痒痒品牌视觉元素" width="700" height="440" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>从「痒痒痒」到品牌语言：一次命名复盘</h3>
+              <p>三个叠字听起来轻盈，背后却经过反复推敲。夜月桃花痒痒痒想保留的，是那种无法被精确描述的春日触动。</p>
+              <div class="card-meta">
+                <span>2026 年 12 月 1 日 · 品牌</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-like="529">
+                  <span class="heart" aria-hidden="true">♥</span> <span class="like-count">529</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tag-cloud" aria-label="热门标签">
+          <span class="tag">#夜月桃花痒痒痒</span>
+          <span class="tag">#桃花夜赏</span>
+          <span class="tag">#春夜微旅</span>
+          <span class="tag">#城市花讯</span>
+          <span class="tag">#桃花手作</span>
+          <span class="tag">#月光摄影</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faqTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="chip">常见问题</span>
+          <h2 id="faqTitle">关于夜月桃花痒痒痒，你可能想问</h2>
+          <p>点击问题展开答案。如果仍有疑问，欢迎通过页脚邮箱与我们联系。</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">夜月桃花痒痒痒的夜游需要提前预约吗？<span class="indicator" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>是的。为保证体验质量，每条夜赏路线都限定人数，建议至少提前两天预约。节假日与盛花期的名额较为紧张，可在官网或线下合作点查询余量。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如果遇到雨天，夜月桃花痒痒痒会取消活动吗？<span class="indicator" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>小雨照常进行，我们会提供轻便雨衣并调整部分路线。若遇大雨或雷电，活动将改期或全额退款，并提前四小时通过短信通知已预约的参与者。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">桃花手作与香氛体验适合儿童参加吗？<span class="indicator" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>手作与香氛体验对 8 岁以上儿童友好，需由成人陪同。部分工具较为精细，现场会有工作人员指导。夜月桃花痒痒痒也提供亲子专场，详情可查看预约页面。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何获取夜月桃花痒痒痒的最新花讯？<span class="indicator" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>关注本页桃花手记板块，或订阅页面底部的春日通讯。花讯通常每周更新一次，盛花期会加密到每周两次，内容包含开花进度与推荐夜赏时段。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" aria-labelledby="joinTitle">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2 id="joinTitle">订阅春日通讯，第一时间收到夜月桃花痒痒痒的花讯</h2>
+            <p>我们只发送与桃花、夜游和城市春夜相关的内容，频率不高，随时可以退订。留下邮箱，让春天准时找到你。</p>
+          </div>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <label for="emailInput" class="skip-link" style="position:static; clip:auto; width:auto; height:auto; overflow:visible; padding:0; background:transparent; color:#fff; font-size:0.82rem;">邮箱地址</label>
+            <input id="emailInput" name="email" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn" type="submit">订阅</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>夜月桃花痒痒痒</h3>
+          <p>以春夜桃花为灵感的城市夜游品牌，围绕夜月、桃花与「痒痒痒」的春日心动，组织夜赏、手作、香氛与影像体验。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="#story">品牌故事</a></li>
+            <li><a href="#experiences">夜游体验</a></li>
+            <li><a href="#journal">桃花手记</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系与关注</h4>
+          <ul>
+            <li><a href="mailto:hello@yueye-taohua.example">hello@yueye-taohua.example</a></li>
+            <li><a href="#join">订阅春日通讯</a></li>
+            <li><a href="#top">回到页面顶部</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>探索关键词</h4>
+          <ul>
+            <li><a href="#experiences">夜月桃花痒痒痒夜赏</a></li>
+            <li><a href="#experiences">桃花手作体验</a></li>
+            <li><a href="#journal">城市桃花花讯</a></li>
+            <li><a href="#faq">夜游预约须知</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 夜月桃花痒痒痒 · 春日限定品牌</span>
+        <span>本页内容为品牌展示，活动时间与地点以实际预约为准。</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "夜月桃花痒痒痒",
+    "description": "以春夜桃花为灵感的城市夜游品牌，提供夜赏、手作、香氛与影像体验。",
+    "slogan": "在夜月与桃花之间，感受痒痒痒的心动",
+    "url": "https://www.yueye-taohua.example",
+    "foundingDate": "2023",
+    "sameAs": []
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "夜月桃花痒痒痒",
+    "url": "https://www.yueye-taohua.example",
+    "inLanguage": "zh-CN",
+    "description": "夜月桃花痒痒痒品牌官方网站，提供夜游体验、桃花手记与春日通讯。"
+  }
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2400);
+      }
+
+      /* ---- Mobile nav ---- */
+      const navToggle = document.getElementById("navToggle");
+      const siteNav = document.getElementById("siteNav");
+
+      if (navToggle && siteNav) {
+        navToggle.addEventListener("click", function () {
+          const open = siteNav.classList.toggle("open");
+          navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+          navToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+        });
+
+        siteNav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (siteNav.classList.contains("open")) {
+              siteNav.classList.remove("open");
+              navToggle.setAttribute("aria-expanded", "false");
+              navToggle.setAttribute("aria-label", "展开导航菜单");
+            }
+          });
+        });
+      }
+
+      /* ---- Filter chips ---- */
+      const filterChips = document.querySelectorAll(".filter-chip");
+      const cards = document.querySelectorAll("#experienceGrid .card");
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          filterChips.forEach(function (c) {
+            c.setAttribute("aria-pressed", "false");
+          });
+          chip.setAttribute("aria-pressed", "true");
+          const filter = chip.getAttribute("data-filter");
+
+          cards.forEach(function (card) {
+            const type = card.getAttribute("data-type");
+            const match = filter === "all" || type === filter;
+            card.style.display = match ? "" : "none";
+          });
+        });
+      });
+
+      /* ---- Like buttons ---- */
+      document.querySelectorAll(".like-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const pressed = btn.getAttribute("aria-pressed") === "true";
+          const countEl = btn.querySelector(".like-count");
+          let base = parseInt(btn.getAttribute("data-like"), 10) || 0;
+
+          if (pressed) {
+            btn.setAttribute("aria-pressed", "false");
+            if (countEl) countEl.textContent = String(base);
+            showToast("已取消点赞");
+          } else {
+            btn.setAttribute("aria-pressed", "true");
+            if (countEl) countEl.textContent = String(base + 1);
+            showToast("感谢你的喜欢，心里痒痒痒");
+          }
+        });
+      });
+
+      /* ---- FAQ accordion ---- */
+      const faqButtons = document.querySelectorAll(".faq-q");
+
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          const panel = btn.nextElementSibling;
+
+          faqButtons.forEach(function (other) {
+            if (other !== btn) {
+              other.setAttribute("aria-expanded", "false");
+              const otherPanel = other.nextElementSibling;
+              if (otherPanel) otherPanel.style.maxHeight = null;
+            }
+          });
+
+          if (expanded) {
+            btn.setAttribute("aria-expanded", "false");
+            if (panel) panel.style.maxHeight = null;
+          } else {
+            btn.setAttribute("aria-expanded", "true");
+            if (panel) panel.style.maxHeight = panel.scrollHeight + "px";
+          }
+        });
+      });
+
+      /* ---- Back to top ---- */
+      const toTop = document.getElementById("toTop");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 420) {
+          toTop.classList.add("show");
+        } else {
+          toTop.classList.remove("show");
+        }
+      }, { passive: true });
+
+      toTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      /* ---- Newsletter form ---- */
+      const form = document.getElementById("subscribeForm");
+      const emailInput = document.getElementById("emailInput");
+      const formMsg = document.getElementById("formMsg");
+
+      if (form && emailInput && formMsg) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const value = emailInput.value.trim();
+          const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+
+          if (!value) {
+            formMsg.textContent = "请先填写邮箱地址，才能收到春日通讯。";
+            emailInput.focus();
+            return;
+          }
+
+          if (!valid) {
+            formMsg.textContent = "邮箱格式似乎不太对，请检查后再试。";
+            emailInput.focus();
+            return;
+          }
+
+          formMsg.textContent = "订阅成功！夜月桃花痒痒痒的花讯会准时抵达你的邮箱。";
+          form.reset();
+          showToast("订阅成功，静候春日花讯");
+        });
+      }
+
+      /* ---- Year ---- */
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+    })();
+  </script>
+
+</body>
+                  </html>
