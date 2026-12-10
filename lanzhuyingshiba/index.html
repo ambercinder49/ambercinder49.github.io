@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兰竹影视_影视内容制作公司_原创剧集与短片出品</title>
+<meta name="description" content="兰竹影视是一家专注原创剧集、短片与纪录片的内容制作公司，提供从剧本孵化、拍摄制作到发行推广的一站式影视服务，作品以东方美学与人文叙事见长。">
+<meta name="keywords" content="兰竹影视,影视内容制作,原创剧集,短片出品,纪录片制作">
+<meta name="author" content="兰竹影视">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14212b;
+  --ink-2:#2f4453;
+  --muted:#5d7a8c;
+  --line:#dbe6ec;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --brand:#0f6f74;
+  --brand-2:#1aa39a;
+  --brand-soft:#e3f4f2;
+  --accent:#c9a227;
+  --accent-soft:#f7efd6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,70,.08);
+  --shadow-hover:0 18px 44px rgba(15,60,70,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,249,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;letter-spacing:0
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.18em;line-height:1.2}
+nav.main-nav{display:flex;align-items:center;gap:6px}
+nav.main-nav a{
+  padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;transition:box-shadow .2s,border-color .2s}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(26,163,154,.14)}
+.search-box input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:132px;color:var(--ink)}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;font:inherit;font-size:.85rem;
+  padding:6px 14px;border-radius:999px;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--brand);color:var(--brand);background:transparent;font:inherit;font-size:.88rem;
+  padding:8px 16px;border-radius:999px;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0d3f47 0%,#12585c 55%,#17766f 100%);color:#eaf7f5}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,162,39,.22),transparent 45%),
+             radial-gradient(circle at 8% 85%,rgba(26,163,154,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 0 84px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.22em;color:#9fe4dc;border:1px solid rgba(159,228,220,.4);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.28;letter-spacing:.01em;font-weight:800}
+.hero h1 em{font-style:normal;color:#f0d78a}
+.hero p.lead{margin-top:20px;font-size:1.02rem;color:#c6e6e2;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn-primary{
+  background:var(--accent);color:#25310f;font-weight:700;border:0;font:inherit;font-weight:700;
+  padding:12px 26px;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary:hover{background:#e0bc45;transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.32)}
+.btn-line{
+  border:1px solid rgba(230,247,245,.55);color:#eaf7f5;background:transparent;font:inherit;
+  padding:12px 26px;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.btn-line:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:460px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 12px;text-align:center}
+.hero-stats b{display:block;font-size:1.4rem;color:#f0d78a;line-height:1.3}
+.hero-stats span{font-size:.76rem;color:#a9d4d0;letter-spacing:.06em}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.38);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual .float-card{
+  position:absolute;left:-18px;bottom:-22px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:14px 18px;box-shadow:var(--shadow-hover);max-width:250px;
+  border-left:4px solid var(--accent);
+}
+.hero-visual .float-card b{display:block;font-size:.95rem;color:var(--brand);margin-bottom:2px}
+.hero-visual .float-card span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- Section base ---------- */
+section{padding:76px 0}
+.sec-head{max-width:760px;margin-bottom:42px}
+.sec-tag{font-size:.78rem;letter-spacing:.24em;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.45rem,2.9vw,2.1rem);margin-top:10px;line-height:1.35;letter-spacing:.01em}
+.sec-head p{margin-top:14px;color:var(--muted);font-size:.98rem}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* ---------- About ---------- */
+.about{background:#fff;border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.about-img{position:relative}
+.about-img img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.about-img .badge{
+  position:absolute;right:-14px;top:-14px;width:104px;height:104px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;text-align:center;
+  font-size:.72rem;line-height:1.35;letter-spacing:.05em;box-shadow:0 12px 26px rgba(15,111,116,.35);
+}
+.about-img .badge b{display:block;font-size:1.35rem;line-height:1.1}
+.about-text h3{font-size:1.2rem;margin-bottom:12px;color:var(--brand)}
+.about-text p{color:var(--ink-2);font-size:.96rem;margin-bottom:14px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.about-points li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:.22s}
+.about-points li:hover{border-color:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.about-points b{display:block;color:var(--brand);font-size:.92rem;margin-bottom:2px}
+.about-points span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- Filter / works ---------- */
+.works{background:var(--bg)}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;align-items:center;justify-content:space-between}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{
+  border:1px solid var(--line);background:#fff;font:inherit;font-size:.86rem;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,111,116,.26)}
+.result-count{font-size:.82rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .26s,box-shadow .26s,border-color .26s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfdde0}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .kind{
+  position:absolute;left:12px;top:12px;background:rgba(13,63,71,.86);color:#eaf7f5;
+  font-size:.72rem;letter-spacing:.08em;padding:4px 11px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;line-height:1.45;margin-bottom:8px}
+.card p{font-size:.88rem;color:var(--muted);flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;font:inherit;font-size:.8rem;color:var(--ink-2);
+  padding:5px 12px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a6d10;font-weight:700}
+.like-btn .heart{font-size:.95rem;line-height:1}
+#noResult{display:none;text-align:center;padding:48px 0;color:var(--muted);font-size:.95rem}
+#noResult b{color:var(--brand)}
+
+/* ---------- Process timeline ---------- */
+.process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;
+  position:relative;transition:.24s;
+}
+.step:hover{background:#fff;box-shadow:var(--shadow-hover);transform:translateY(-4px);border-color:#bfdde0}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:var(--brand-soft);display:block;line-height:1;margin-bottom:12px;
+  letter-spacing:.02em;
+}
+.step h3{font-size:1rem;margin-bottom:8px;color:var(--brand)}
+.step p{font-size:.86rem;color:var(--muted)}
+
+/* ---------- Insights ---------- */
+.insights{background:var(--bg)}
+.insight-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:26px}
+.insight-main{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:.24s;
+}
+.insight-main:hover{box-shadow:var(--shadow-hover)}
+.insight-main img{aspect-ratio:16/8.4;object-fit:cover;width:100%}
+.insight-main .pad{padding:26px 28px 30px}
+.insight-main h3{font-size:1.3rem;line-height:1.45;margin:10px 0 12px}
+.insight-main p{font-size:.93rem;color:var(--muted)}
+.insight-list{display:flex;flex-direction:column;gap:16px}
+.insight-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;gap:16px;align-items:flex-start;transition:.22s;
+}
+.insight-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateX(3px)}
+.insight-item .date{
+  flex:0 0 auto;text-align:center;background:var(--brand-soft);color:var(--brand);
+  border-radius:10px;padding:7px 11px;line-height:1.25;
+}
+.insight-item .date b{display:block;font-size:1.05rem}
+.insight-item .date span{font-size:.68rem;letter-spacing:.06em}
+.insight-item h4{font-size:.96rem;line-height:1.5;margin-bottom:4px}
+.insight-item p{font-size:.82rem;color:var(--muted)}
+.pill{display:inline-block;font-size:.72rem;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 10px;letter-spacing:.06em}
+
+/* ---------- Voices / testimonials ---------- */
+.voices{background:linear-gradient(180deg,#0d3f47,#12585c);color:#eaf7f5}
+.voices .sec-tag{color:#9fe4dc}
+.voices .sec-head h2{color:#fff}
+.voices .sec-head p{color:#a9d4d0}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.voice{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);
+  padding:26px 24px;transition:.24s;
+}
+.voice:hover{background:rgba(255,255,255,.1);transform:translateY(-4px);border-color:rgba(240,215,138,.5)}
+.voice .quote{font-size:2rem;color:var(--accent);line-height:1;margin-bottom:10px;font-family:Georgia,serif}
+.voice p{font-size:.92rem;color:#d5ece9;margin-bottom:18px}
+.voice .who{display:flex;align-items:center;gap:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.voice .who .av{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#25310f;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.voice .who b{display:block;font-size:.9rem;color:#fff}
+.voice .who span{font-size:.76rem;color:#a9d4d0}
+
+/* ---------- FAQ ---------- */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-list{max-width:840px}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;background:var(--bg);transition:.2s}
+.faq-item:hover{border-color:#bfdde0}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font:inherit;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:18px 52px 18px 20px;cursor:pointer;position:relative;transition:color .2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;font-weight:400;color:var(--brand);transition:transform .26s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 20px 20px;font-size:.9rem;color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.cta{background:linear-gradient(120deg,#0f6f74,#1aa39a);color:#fff;text-align:center;padding:70px 0}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.4;max-width:24em;margin:0 auto}
+.cta p{margin:16px auto 0;color:#d5f3ef;max-width:38em;font-size:.96rem}
+.cta .hero-actions{justify-content:center}
+.cta .btn-line{border-color:rgba(255,255,255,.7)}
+.cta .btn-line:hover{background:#fff;color:var(--brand)}
+
+/* ---------- Footer ---------- */
+footer.site{background:#0b2c33;color:#9dc2c0;padding:58px 0 26px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px}
+footer .logo{color:#eaf7f5;margin-bottom:14px}
+footer .logo small{color:#7fa9a8}
+footer p.about-foot{color:#8fb4b3;font-size:.85rem;max-width:30em}
+.foot-col h4{color:#eaf7f5;font-size:.92rem;margin-bottom:14px;letter-spacing:.06em}
+.foot-col li{margin-bottom:9px}
+.foot-col a{color:#9dc2c0;transition:color .2s}
+.foot-col a:hover{color:#f0d78a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#7fa9a8}
+.foot-bottom .kw{color:#a9d4d0}
+.social{display:flex;gap:9px;margin-top:16px}
+.social button{
+  width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:transparent;
+  color:#cfe6e4;font:inherit;font-size:.76rem;cursor:pointer;transition:.2s;
+}
+.social button:hover{background:var(--accent);color:#25310f;border-color:var(--accent);font-weight:700}
+
+/* ---------- Back to top / toast ---------- */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,111,116,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(11,44,51,.95);color:#eaf7f5;font-size:.88rem;padding:11px 22px;border-radius:999px;
+  opacity:0;visibility:hidden;transition:.3s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.3);white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:44px;padding:56px 0 64px}
+  .hero p.lead{max-width:none}
+  .hero-visual .float-card{left:auto;right:10px;bottom:-18px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .insight-grid{grid-template-columns:1fr}
+  .voice-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:36px}
+  .about-img{max-width:560px}
+}
+@media (max-width:768px){
+  section{padding:54px 0}
+  .burger{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw 18px;
+    box-shadow:0 18px 30px rgba(15,60,70,.1);
+    display:none;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:12px 14px;font-size:.96rem;border-radius:10px}
+  .search-box input{width:96px}
+  .btn-ghost{display:none}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:10px}
+  .hero-stats b{font-size:1.1rem}
+  .hero-stats span{font-size:.68rem}
+  .about-points{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .voice-grid{grid-template-columns:1fr}
+  .filter-row{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr;gap:28px}
+  .foot-bottom{flex-direction:column;gap:6px}
+  .hero-visual .float-card{position:static;margin-top:16px;max-width:none}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+  .logo .mark{width:34px;height:34px;font-size:.85rem}
+  .logo{font-size:1.08rem}
+  #toast{font-size:.8rem;padding:10px 16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="兰竹影视首页">
+      <span class="mark">兰竹</span>
+      <span>兰竹影视<small>LANZHU FILMS</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于兰竹</a>
+      <a href="#works">作品精选</a>
+      <a href="#process">制作流程</a>
+      <a href="#insights">行业观察</a>
+      <a href="#voices">合作方说</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <input type="search" id="searchInput" placeholder="搜索作品关键词" aria-label="搜索兰竹影视作品">
+        <button type="submit" aria-label="执行搜索">搜索</button>
+      </form>
+      <button class="btn-ghost" type="button" id="shareBtn">分享本站</button>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">原创剧集 · 短片 · 纪录片</span>
+        <h1>兰竹影视，把东方叙事<br>拍成<em>可被记住的画面</em></h1>
+        <p class="lead">兰竹影视是一家以原创内容为核心的影视制作公司。我们围绕剧集、短片与纪录片三条产品线，从剧本孵化、拍摄制作到发行推广提供完整链路，让每一个故事都拥有清晰的美学与稳定的品质。</p>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button" id="contactBtn">预约项目沟通</button>
+          <a class="btn-line" href="#works">浏览作品精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>部原创作品</span></div>
+          <div><b>38</b><span>项行业提名</span></div>
+          <div><b>12</b><span>年制作经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="兰竹影视拍摄现场，导演与摄影团队在布置灯光与机位" width="1000" height="750" loading="eager">
+        <div class="float-card">
+          <b>《竹影长街》已杀青</b>
+          <span>都市群像剧集 · 预计 2027 年春季上线</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=900&q=70" alt="兰竹影视创作会议，编剧与制片人在讨论剧集分镜脚本" width="900" height="720" loading="lazy">
+          <div class="badge"><b>2014</b>兰竹成立</div>
+        </div>
+        <div class="about-text">
+          <span class="sec-tag">About Lanzhu</span>
+          <h2 style="font-size:clamp(1.45rem,2.9vw,2.1rem);margin:10px 0 16px">以兰之清雅、竹之坚韧，做长期主义的影视内容</h2>
+          <p>兰竹影视成立于 2014 年，团队由编剧、导演、摄影、美术与后期制作人员组成。我们把“兰竹”理解为一种创作态度：兰取其清雅，竹取其坚韧，既追求画面的克制与留白，也坚持把每一部作品做完整、做扎实。</p>
+          <p>十余年间，兰竹影视持续在剧集、短片与纪录片领域积累作品，形成了从选题评估、剧本工坊、拍摄执行到发行分发的标准化流程。我们更愿意在一部作品上花足够长的时间，让叙事、表演与影像彼此支撑。</p>
+          <ul class="about-points">
+            <li><b>剧本工坊</b><span>三轮打磨与读剧会</span></li>
+            <li><b>自有摄制组</b><span>稳定班底长期协作</span></li>
+            <li><b>全流程监制</b><span>从开机到交付可控</span></li>
+            <li><b>多平台发行</b><span>覆盖长视频与海外</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="works" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2>作品精选：兰竹影视的三种叙事方向</h2>
+        <p>剧集负责群像与时间，短片负责密度与实验，纪录片负责真实与耐心。点击标签可按类型筛选，也可以直接搜索片名或题材关键词。</p>
+      </div>
+
+      <div class="filter-row">
+        <div class="tags" id="tagRow" role="group" aria-label="作品类型筛选">
+          <button class="tag active" data-filter="all" type="button">全部作品</button>
+          <button class="tag" data-filter="剧集" type="button">剧集</button>
+          <button class="tag" data-filter="短片" type="button">短片</button>
+          <button class="tag" data-filter="纪录片" type="button">纪录片</button>
+          <button class="tag" data-filter="城市" type="button">城市叙事</button>
+        </div>
+        <span class="result-count" id="resultCount">共 6 部作品</span>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-type="剧集 城市" data-title="竹影长街 都市群像 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="剧集《竹影长街》场景剧照，夜晚城市街道的电影感光影" width="800" height="500" loading="lazy">
+            <span class="kind">剧集</span>
+          </div>
+          <div class="body">
+            <h3>《竹影长街》</h3>
+            <p>以一条老街为切口，讲述三代人相邻而居的日常与变迁。兰竹影视用克制的镜头语言，把城市更新写进人物命运。</p>
+            <div class="meta">
+              <span>24 集 · 2027 待播</span>
+              <button class="like-btn" type="button" data-like="86" aria-pressed="false"><span class="heart">♡</span><span class="num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="短片" data-title="一叶入镜 短片 实验 水墨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="短片《一叶入镜》片场，摄影机在自然光线下的特写画面" width="800" height="500" loading="lazy">
+            <span class="kind">短片</span>
+          </div>
+          <div class="body">
+            <h3>《一叶入镜》</h3>
+            <p>一部 18 分钟的影像实验短片，以水墨留白为视觉母题，讲述一位老摄影师与最后一卷胶片告别的一天。</p>
+            <div class="meta">
+              <span>短片 · 2026 展映</span>
+              <button class="like-btn" type="button" data-like="124" aria-pressed="false"><span class="heart">♡</span><span class="num">124</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片 城市" data-title="手艺人 纪录片 城市 非遗">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="纪录片《手艺人》拍摄现场，匠人在工作室制作竹器的手部特写" width="800" height="500" loading="lazy">
+            <span class="kind">纪录片</span>
+          </div>
+          <div class="body">
+            <h3>《手艺人·竹与线》</h3>
+            <p>兰竹影视纪录片组历时十个月走访六座城市，记录竹编、木作与丝线手艺人的工作现场，让慢手艺被看见。</p>
+            <div class="meta">
+              <span>6 集 · 2026 上线</span>
+              <button class="like-btn" type="button" data-like="97" aria-pressed="false"><span class="heart">♡</span><span class="num">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-title="长夜有光 剧集 悬疑 人文">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧集《长夜有光》夜戏布光现场，蓝色调灯光下的电影摄影机" width="800" height="500" loading="lazy">
+            <span class="kind">剧集</span>
+          </div>
+          <div class="body">
+            <h3>《长夜有光》</h3>
+            <p>一部以小镇为舞台的悬疑剧集，兰竹影视以低饱和影像与扎实群像，讨论普通人在困境中的选择与善意。</p>
+            <div class="meta">
+              <span>16 集 · 2026 已播</span>
+              <button class="like-btn" type="button" data-like="203" aria-pressed="false"><span class="heart">♡</span><span class="num">203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="短片 城市" data-title="地铁末班 短片 城市 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="短片《地铁末班》剧照，夜晚地铁站台与行人剪影" width="800" height="500" loading="lazy">
+            <span class="kind">短片</span>
+          </div>
+          <div class="body">
+            <h3>《地铁末班》</h3>
+            <p>12 分钟的城市短片，一个夜晚、一节车厢、四个陌生人。兰竹影视用极简场景完成一次关于陌生善意的表达。</p>
+            <div class="meta">
+              <span>短片 · 2026 展映</span>
+              <button class="like-btn" type="button" data-like="158" aria-pressed="false"><span class="heart">♡</span><span class="num">158</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-title="山中来信 纪录片 自然 人文">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="纪录片《山中来信》取景地，云雾缭绕的群山与竹林" width="800" height="500" loading="lazy">
+            <span class="kind">纪录片</span>
+          </div>
+          <div class="body">
+            <h3>《山中来信》</h3>
+            <p>兰竹影视自然纪录片新作，跟拍一支山村邮路十余年，用一封封信串起山乡的变化与坚守。</p>
+            <div class="meta">
+              <span>4 集 · 2027 制作中</span>
+              <button class="like-btn" type="button" data-like="71" aria-pressed="false"><span class="heart">♡</span><span class="num">71</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult">没有找到相关作品，试试其他关键词，例如 <b>剧集</b>、<b>短片</b> 或 <b>纪录片</b>。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">How We Work</span>
+        <h2>兰竹影视的四段式制作流程</h2>
+        <p>一部作品从想法到上线，通常要经过四个阶段。每一阶段都有明确的交付物与评审节点，让创作的自由与制作的确定性同时成立。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选题与剧本孵化</h3>
+          <p>从人物与主题出发做可行性评估，进入剧本工坊完成三轮打磨，并以读剧会检验台词与节奏。</p>
+        </div>
+        <div class="step">
+          <h3>筹备与视觉设计</h3>
+          <p>完成分镜、场景勘景、美术与造型方案，锁定摄影风格与色彩基调，形成可执行的拍摄计划。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄与现场管理</h3>
+          <p>自有摄制组按日计划推进，制片与监制双线控场，素材当日备份与粗剪回看，问题不过夜。</p>
+        </div>
+        <div class="step">
+          <h3>后期与发行交付</h3>
+          <p>剪辑、调色、声音与配乐分级完成，多版本交付适配长视频平台与海外发行需求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="insights" id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Insights</span>
+        <h2>行业观察：兰竹影视的创作笔记</h2>
+        <p>我们把制作过程中的经验与判断整理成笔记，关于剧集、短片与纪录片，也关于内容行业的当下。</p>
+      </div>
+      <div class="insight-grid">
+        <article class="insight-main">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=1000&q=70" alt="兰竹影视后期机房，剪辑师在多屏工作台进行剧集粗剪" width="1000" height="520" loading="lazy">
+          <div class="pad">
+            <span class="pill">制作方法</span>
+            <h3>剧集节奏为什么越来越依赖“留白”</h3>
+            <p>观众的信息处理速度在变快，但对情绪的要求反而更高。兰竹影视在多部剧集的剪辑实践中发现，适度留白比密集信息更能建立人物关系。我们在《竹影长街》中把大量对话戏改为静默场景，用环境音与停顿承担叙事，观众反馈反而更集中。留白不是慢，而是把注意力交还给观众。</p>
+          </div>
+        </article>
+        <div class="insight-list">
+          <article class="insight-item">
+            <div class="date"><b>12</b><span>月 03</span></div>
+            <div>
+              <h4>短片创作的密度：18 分钟能装下什么</h4>
+              <p>短片不是长片的压缩，而是另一种结构。兰竹影视短片组总结出“一个场景、两个人物、三次转折”的基本密度模型。</p>
+            </div>
+          </article>
+          <article class="insight-item">
+            <div class="date"><b>11</b><span>月 21</span></div>
+            <div>
+              <h4>纪录片拍摄中的信任成本</h4>
+              <p>《手艺人》系列开拍前，兰竹影视团队平均要与拍摄对象相处两个月，信任是纪录片的隐形预算。</p>
+            </div>
+          </article>
+          <article class="insight-item">
+            <div class="date"><b>11</b><span>月 08</span></div>
+            <div>
+              <h4>从剧本工坊到拍板：一次开机前的三轮评审</h4>
+              <p>兰竹影视将创作决策拆成三次评审会，分别解决故事、视觉与预算问题，减少现场临时改动。</p>
+            </div>
+          </article>
+          <article class="insight-item">
+            <div class="date"><b>10</b><span>月 26</span></div>
+            <div>
+              <h4>城市叙事：把街角拍成主角</h4>
+              <p>在《地铁末班》《竹影长街》中，城市空间不只是背景板，兰竹影视尝试让场景承担情绪与人物关系。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Partners</span>
+        <h2>合作方怎么说兰竹影视</h2>
+        <p>从平台到品牌，从主创到拍摄对象，合作方的反馈是我们判断作品质量的重要参照。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice">
+          <div class="quote">“</div>
+          <p>兰竹影视在剧本阶段的投入超出预期，交付的分集大纲与人物小传非常完整，让平台侧的项目评估效率提高很多。</p>
+          <div class="who">
+            <span class="av">林</span>
+            <div><b>林女士</b><span>长视频平台内容合作</span></div>
+          </div>
+        </div>
+        <div class="voice">
+          <div class="quote">“</div>
+          <p>拍摄现场管理很稳，日计划几乎没有拖延。作为品牌方，我们最看重的是沟通透明与按时交付，这两点兰竹都做到了。</p>
+          <div class="who">
+            <span class="av">周</span>
+            <div><b>周先生</b><span>品牌影像项目负责人</span></div>
+          </div>
+        </div>
+        <div class="voice">
+          <div class="quote">“</div>
+          <p>纪录片团队尊重拍摄对象的节奏，不催促、不摆拍。兰竹影视让我们觉得被认真对待，这也是我们愿意长期合作的原因。</p>
+          <div class="who">
+            <span class="av">陈</span>
+            <div><b>陈师傅</b><span>《手艺人》拍摄对象</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于兰竹影视的常见问题</h2>
+        <p>如果你正在寻找影视制作合作方，以下问题可能对你有帮助。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">兰竹影视主要承接哪些类型的项目？</button>
+          <div class="faq-a"><p>兰竹影视目前承接三类项目：原创剧集的联合开发与承制、品牌与机构短片定制、纪录片策划与拍摄。我们也接受基于既有 IP 的改编与续作开发，具体合作方式可按项目阶段灵活组合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从沟通到开机一般需要多长时间？</button>
+          <div class="faq-a"><p>短片项目通常 3 至 6 周可完成筹备并开机；剧集项目因剧本体量较大，一般需要 2 至 4 个月的前期孵化。兰竹影视会在首次沟通后提供一份阶段排期表，明确每个节点的交付物与评审方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否可以只参与剧本或后期环节？</button>
+          <div class="faq-a"><p>可以。兰竹影视支持模块化合作，包括剧本工坊、拍摄承制、后期剪辑与调色、声音制作等单独环节。若项目已有团队，我们也提供监制与顾问服务，帮助把控整体质量与进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品完成后如何发行与推广？</button>
+          <div class="faq-a"><p>兰竹影视与多家长视频平台及海外发行渠道保持合作，可根据作品类型制定发行方案。推广层面我们会提供物料包、展映策划与媒体沟通支持，并配合平台完成上线节奏安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向兰竹影视提交项目或剧本？</button>
+          <div class="faq-a"><p>可通过页面底部的投稿入口提交项目简介、主创信息与剧本片段。兰竹影视内容组会在十个工作日内完成初筛并回复，进入下一阶段的提案会安排一次线上沟通会。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <h2>如果你有一个值得被拍出来的故事，兰竹影视愿意陪你把它做完</h2>
+      <p>无论是剧集、短片还是纪录片，我们都从一次坦诚的沟通开始。告诉我们你的想法、周期与预算，兰竹影视会给出可执行的路径。</p>
+      <div class="hero-actions">
+        <button class="btn-primary" type="button" id="submitBtn">提交项目简介</button>
+        <button class="btn-line" type="button" id="copyBtn">复制联系邮箱</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" aria-label="兰竹影视">
+          <span class="mark">兰竹</span>
+          <span>兰竹影视<small>LANZHU FILMS</small></span>
+        </a>
+        <p class="about-foot">兰竹影视专注原创剧集、短片与纪录片的内容制作，以东方美学与人文叙事为核心，提供从剧本孵化到发行推广的完整服务。</p>
+        <div class="social">
+          <button type="button" data-share="微信">微信</button>
+          <button type="button" data-share="微博">微博</button>
+          <button type="button" data-share="小红书">小红书</button>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于兰竹影视</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insights">行业观察</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容类型</h4>
+        <ul>
+          <li><a href="#works">原创剧集</a></li>
+          <li><a href="#works">品牌短片</a></li>
+          <li><a href="#works">人文纪录片</a></li>
+          <li><a href="#works">城市叙事单元</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li>商务合作：hello@lanzhufilms.cn</li>
+          <li>项目投稿：story@lanzhufilms.cn</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>地址：兰竹影视创作中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 兰竹影视 · 保留所有权利</span>
+      <span class="kw">原创剧集 · 短片出品 · 纪录片制作 · 影视内容制作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "兰竹影视",
+  "alternateName": "Lanzhu Films",
+  "url": "https://www.lanzhufilms.cn/",
+  "description": "兰竹影视是一家专注原创剧集、短片与纪录片的内容制作公司，提供剧本孵化、拍摄制作到发行推广的一站式服务。",
+  "foundingDate": "2014",
+  "email": "hello@lanzhufilms.cn",
+  "knowsAbout": ["原创剧集", "短片出品", "纪录片制作", "影视内容制作"],
+  "sameAs": ["https://weibo.com/", "https://www.xiaohongshu.com/"]
+}
+</script>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* Share button + social */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'兰竹影视', text:'原创剧集、短片与纪录片的内容制作公司', url:location.href}).catch(function(){});
+    } else {
+      toast('分享链接已准备好，可复制浏览器地址转发给朋友');
+    }
+  });
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已生成前往' + btn.getAttribute('data-share') + '的分享提示，可在新窗口粘贴链接');
+    });
+  });
+
+  /* Copy email */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var mail = 'hello@lanzhufilms.cn';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        toast('邮箱已复制：' + mail);
+      }).catch(function(){ toast('邮箱：' + mail); });
+    } else {
+      toast('邮箱：' + mail);
+    }
+  });
+
+  /* Contact / submit */
+  function popup(msg){ toast(msg); }
+  document.getElementById('contactBtn').addEventListener('click', function(){
+    popup('预约通道已开启：请将项目类型与周期发送至 hello@lanzhufilms.cn');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    popup('投稿入口：请将项目简介与剧本片段发送至 story@lanzhufilms.cn');
+  });
+
+  /* Works filter + search */
+  var tags = document.querySelectorAll('#tagRow .tag');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var matchType = (activeFilter === 'all') || type.indexOf(activeFilter) > -1;
+      var matchText = !q || title.toLowerCase().indexOf(q) > -1;
+      var ok = matchType && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 部作品';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(shown ? '找到 ' + shown + ' 部与“' + q + '”相关的作品' : '未找到相关作品，可尝试“剧集”“短片”或“纪录片”');
+    }
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var now = liked ? base + 1 : base;
+      numEl.textContent = now;
+      heart.textContent = liked ? '♥' : '♡';
+      toast(liked ? '已收藏该作品，感谢支持兰竹影视' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 40 + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
